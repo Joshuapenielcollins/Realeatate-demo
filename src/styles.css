@@ -736,6 +736,8 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.15); }
 .fbot { position: relative; z-index: 2; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 1240px; margin: 40px auto 0; padding-top: 26px; border-top: 1px solid #ffffff1a; font-size: 13.5px; color: #ffffff8c; }
 .fbot nav { display: flex; gap: 22px; }
 .fbot a:hover { color: #fff; }
+.fbot .elvtera { margin-left: auto; opacity: .55; letter-spacing: .02em; }
+.fbot .elvtera:hover { opacity: 1; color: #fff; }
 .fwm { position: relative; height: clamp(180px, 27vw, 395px); margin-top: 44px; }
 .wm { position: absolute; left: 50%; bottom: 12%; color: #1A1A1A; font-size: clamp(90px, 25vw, 380px); font-weight: 600; line-height: .8; letter-spacing: -.06em; white-space: nowrap; transform: translateX(-50%); user-select: none; }
 .house { position: absolute; top: -6%; right: 0; z-index: 1; width: clamp(160px, 31vw, 449px); will-change: transform; }

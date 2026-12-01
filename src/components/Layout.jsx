@@ -156,7 +156,7 @@ function Footer() {
         <div className="fcol"><h5>Company</h5><Link to="/about">About us</Link><Link to="/about#team">Our agents</Link><Link to="/contact?topic=selling">Sell with Marlowe</Link><Link to="/mortgage">Mortgage estimate</Link></div>
         <div className="fcol"><h5>Office</h5><p className="addr">{BRAND.address[0]}<br />{BRAND.address[1]}<br /><a href={BRAND.phoneHref}>{BRAND.phone}</a><a href={`mailto:${BRAND.email}`}>{BRAND.email}</a></p></div>
       </div>
-      <div className="fbot"><span>© {new Date().getFullYear()} {BRAND.name} {BRAND.suffix}. Licensed real estate broker in FL, TX, CA and CO.</span><nav><Link to="/privacy">Privacy Policy</Link><Link to="/terms">Terms</Link><Link to="/fair-housing">Fair Housing</Link></nav></div>
+      <div className="fbot"><span>© {new Date().getFullYear()} {BRAND.name} {BRAND.suffix}. Licensed real estate broker in FL, TX, CA and CO.</span><nav><Link to="/privacy">Privacy Policy</Link><Link to="/terms">Terms</Link><Link to="/fair-housing">Fair Housing</Link></nav><a className="elvtera" href="https://elvtera.com" target="_blank" rel="noopener noreferrer">Built by Elvtera</a></div>
       <div className="fwm" ref={fwmRef}>
         <div className="wm" ref={wmRef} aria-hidden="true">{BRAND.wordmark}</div>
         <div className="house" ref={houseRef}><img src="/assets/footer-houses.webp" alt="" loading="lazy" /></div>
